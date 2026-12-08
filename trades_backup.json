@@ -70,5 +70,19 @@
     "exit_price": 1008.4,
     "exit_pnl": -5.7,
     "close_date": "2026-07-23"
+  },
+  {
+    "ticker": "LTTS",
+    "entry": 4503.9,
+    "sl": 4185.0,
+    "target1": 5301.1,
+    "target2": 6098.4,
+    "score": 16.0,
+    "adx": 43.1,
+    "vol_surge": 2.2,
+    "entry_date": "2026-12-08",
+    "days_held": 0,
+    "t1_hit": false,
+    "status": "OPEN"
   }
 ]
