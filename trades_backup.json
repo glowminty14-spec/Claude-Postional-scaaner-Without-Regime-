@@ -81,7 +81,21 @@
     "adx": 43.1,
     "vol_surge": 2.2,
     "entry_date": "2026-12-08",
-    "days_held": 9,
+    "days_held": 10,
+    "t1_hit": false,
+    "status": "OPEN"
+  },
+  {
+    "ticker": "BSE",
+    "entry": 4317.1,
+    "sl": 3979.7,
+    "target1": 5160.6,
+    "target2": 6004.1,
+    "score": 16.0,
+    "adx": 43.4,
+    "vol_surge": 4.7,
+    "entry_date": "2026-12-18",
+    "days_held": 0,
     "t1_hit": false,
     "status": "OPEN"
   }
