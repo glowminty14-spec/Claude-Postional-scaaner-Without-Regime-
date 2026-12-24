@@ -81,7 +81,7 @@
     "adx": 43.1,
     "vol_surge": 2.2,
     "entry_date": "2026-12-08",
-    "days_held": 15,
+    "days_held": 16,
     "t1_hit": false,
     "status": "OPEN"
   },
@@ -95,7 +95,7 @@
     "adx": 43.4,
     "vol_surge": 4.7,
     "entry_date": "2026-12-18",
-    "days_held": 5,
+    "days_held": 6,
     "t1_hit": false,
     "status": "OPEN"
   }
